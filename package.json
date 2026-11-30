@@ -1,0 +1,52 @@
+{
+	"name": "shadcn-linter",
+	"version": "0.1.5",
+	"description": "Shared @shadcn/lint policy for Tailwind v4 + shadcn projects. Rem-first, fluid, ESLint and Oxlint.",
+	"type": "module",
+	"license": "MIT",
+	"private": true,
+	"exports": {
+		"./eslint": "./eslint.js",
+		"./oxlint": "./oxlint.js",
+		"./presets/rem-first": "./presets/rem-first.js",
+		"./presets/shadcn-contracts": "./presets/shadcn-contracts.js",
+		"./contracts/*": "./contracts/*.js"
+	},
+	"files": [
+		"eslint.js",
+		"oxlint.js",
+		"presets/",
+		"contracts/",
+		"templates/",
+		"skills/"
+	],
+	"engines": {
+		"node": ">=24"
+	},
+	"scripts": {
+		"test": "vitest run",
+		"test:watch": "vitest",
+		"lint:self": "oxlint",
+		"hooks:install": "husky"
+	},
+	"peerDependencies": {
+		"@shadcn/lint": ">=0.1.1",
+		"@typescript-eslint/parser": ">=8.40.0"
+	},
+	"peerDependenciesMeta": {
+		"@typescript-eslint/parser": {
+			"optional": true
+		}
+	},
+	"devDependencies": {
+		"@shadcn/lint": "0.1.1",
+		"@typescript-eslint/parser": "^8.40.0",
+		"eslint": "^9.30.0",
+		"husky": "^9.1.7",
+		"oxlint": "1.80.0",
+		"tailwindcss": "^4",
+		"vite": "^8.3.0",
+		"vitest": "^5.0.1"
+	},
+	"packageManager": "pnpm@12.15.0"
+}

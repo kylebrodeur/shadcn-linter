@@ -1,0 +1,9 @@
+# shadcn-linter
+> Shared design-system lint policy for Tailwind v4 and shadcn/ui projects.
+
+## Core Documentation
+- [README.md](README.md): Overview, preset matrix, and installation guide
+- [AGENTS.md](AGENTS.md): Agent role card and invariants
+- [docs/quickstart.md](docs/quickstart.md): Quickstart guide
+- [docs/how-to.md](docs/how-to.md): Practical usage recipes
+- [docs/RUNBOOK.md](docs/RUNBOOK.md): Operational reference and troubleshooting
