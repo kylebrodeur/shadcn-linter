@@ -1,9 +1,9 @@
 {
 	"name": "shadcn-linter",
-	"version": "0.1.5",
+	"version": "0.1.6",
 	"description": "Shared @shadcn/lint policy for Tailwind v4 + shadcn projects. Rem-first, fluid, ESLint and Oxlint.",
 	"type": "module",
-	"license": "MIT",
+	"license": "Apache-2.0",
 	"private": true,
 	"exports": {
 		"./eslint": "./eslint.js",

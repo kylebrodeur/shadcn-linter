@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.1.6
+
+- The `package.json` `license` field is `Apache-2.0`, matching the `LICENSE`
+  file. It had read `MIT`, which contradicted the license the repo ships. No
+  code changed.
+
 ## v0.1.5
 
 - Peer range widened to `>=0.1.1` and the dev pin moved to 0.1.1. The previous
